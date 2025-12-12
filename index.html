@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="form-wrapper">
+        <h1>Student Registration Form</h1>
+        <p class="subtitle">Please fill out the form below to register</p>
+
+        <form id="registrationForm" method="POST">
+          <!-- Full Name -->
+          <div class="form-group">
+            <label for="fullName">Full Name *</label>
+            <input
+              type="text"
+              id="fullName"
+              name="fullName"
+              placeholder="Enter your full name"
+              required
+            />
+            <span class="error-message" id="nameError"></span>
+          </div>
+
+          <!-- Email -->
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email address"
+              required
+            />
+            <span class="error-message" id="emailError"></span>
+          </div>
+
+          <!-- Password -->
+          <div class="form-group">
+            <label for="password">Password *</label>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="Enter a strong password"
+              required
+            />
+            <span class="error-message" id="passwordError"></span>
+            <small>Password must be at least 6 characters</small>
+          </div>
+
+          <!-- Confirm Password -->
+          <div class="form-group">
+            <label for="confirmPassword">Confirm Password *</label>
+            <input
+              type="password"
+              id="confirmPassword"
+              name="confirmPassword"
+              placeholder="Confirm your password"
+              required
+            />
+            <span class="error-message" id="confirmPasswordError"></span>
+          </div>
+
+          <!-- Phone Number -->
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="Enter your phone number"
+              required
+            />
+            <span class="error-message" id="phoneError"></span>
+          </div>
+
+          <!-- Date of Birth -->
+          <div class="form-group">
+            <label for="dob">Date of Birth *</label>
+            <input type="date" id="dob" name="dob" required />
+            <span class="error-message" id="dobError"></span>
+          </div>
+
+          <!-- Gender -->
+          <div class="form-group">
+            <label>Gender *</label>
+            <div class="radio-group">
+              <label class="radio-label">
+                <input type="radio" name="gender" value="Male" required />
+                Male
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="gender" value="Female" required />
+                Female
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="gender" value="Other" required />
+                Other
+              </label>
+            </div>
+            <span class="error-message" id="genderError"></span>
+          </div>
+
+          <!-- Terms and Conditions -->
+          <div class="form-group checkbox-group">
+            <label class="checkbox-label">
+              <input type="checkbox" id="terms" name="terms" required />
+              I agree to the Terms and Conditions *
+            </label>
+            <span class="error-message" id="termsError"></span>
+          </div>
+
+          <!-- Submit and Reset Buttons -->
+          <div class="button-group">
+            <button type="submit" class="btn btn-submit">Register</button>
+            <button type="reset" class="btn btn-reset">Clear Form</button>
+          </div>
+        </form>
+
+        <!-- Success Message -->
+        <div id="successMessage" class="success-message" style="display: none">
+          <h3>✓ Registration Successful!</h3>
+          <p id="successDetails"></p>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
